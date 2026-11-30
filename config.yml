@@ -1,0 +1,57 @@
+backend:
+  name: github
+  repo: YOUR_GITHUB_NAME/YOUR_REPOSITORY
+  branch: main
+  auth_type: pkce
+  app_id: YOUR_GITHUB_OAUTH_CLIENT_ID
+media_folder: "images"
+public_folder: "/images"
+locale: "ru"
+site_url: "https://YOUR-SITE.pages.dev"
+display_url: "https://YOUR-SITE.pages.dev"
+collections:
+  - name: "content"
+    label: "Содержание сайта"
+    files:
+      - name: "main"
+        label: "Тексты памятки"
+        file: "content/content.json"
+        format: "json"
+        fields:
+          - label: "Главный экран"
+            name: "hero"
+            widget: "object"
+            fields:
+              - {label: "Заголовок", name: "title", widget: "string"}
+              - {label: "Описание", name: "description", widget: "text"}
+              - {label: "Текст иллюстрации", name: "art_text", widget: "string"}
+          - label: "Сроки операции"
+            name: "dates"
+            widget: "object"
+            fields:
+              - {label: "Заголовок раздела", name: "title", widget: "string"}
+          - label: "Перед госпитализацией"
+            name: "before"
+            widget: "object"
+            fields:
+              - {label: "Заголовок раздела", name: "title", widget: "string"}
+          - label: "Питание перед операцией"
+            name: "food"
+            widget: "object"
+            fields:
+              - {label: "Заголовок раздела", name: "title", widget: "string"}
+          - label: "День операции"
+            name: "day"
+            widget: "object"
+            fields:
+              - {label: "Заголовок раздела", name: "title", widget: "string"}
+          - label: "Когда нужна срочная помощь"
+            name: "urgent"
+            widget: "object"
+            fields:
+              - {label: "Заголовок раздела", name: "title", widget: "string"}
+          - label: "Чек-лист"
+            name: "checklist"
+            widget: "object"
+            fields:
+              - {label: "Заголовок раздела", name: "title", widget: "string"}
